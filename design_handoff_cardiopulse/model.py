@@ -13,8 +13,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import (accuracy_score, precision_score, recall_score,
                              f1_score, confusion_matrix)
 
-DATA_PATH = "heart_disease_risk_dataset_earlymed.csv"
-
+import os
+DATA_PATH = os.path.join(os.path.dirname(__file__), "heart_disease_risk_dataset_earlymed.csv")
 # (column key, human label) — order/spelling must match the CSV columns
 SYMPTOMS = [
     ("Chest_Pain", "Chest Pain"), ("Shortness_of_Breath", "Shortness of Breath"),
